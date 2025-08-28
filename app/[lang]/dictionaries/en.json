@@ -1,0 +1,211 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "whyUs": "Why Us?",
+    "services": "Services",
+    "library": "Library",
+    "bookConsultation": "Book Consultation",
+    "career": "Career & Training",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "hero": {
+      "title": "Capital Smart Finance & Business Consulting",
+      "subtitle": "Professional financial consultancy services for businesses in Egypt and the GCC",
+      "cta": "Book a Free Consultation"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Capital Smart Finance & Business Consulting Company was established to be one of the best professional companies in Egypt and Middle East that includes an elite group of certified accountants and consultants specialized in various financial and administrative fields. We are strive at Capital Smart company to provide the best Consulting services with a 'one-stop solution and multiple consulting solutions and We constantly uphold our commitment to transparency, and dedication to building long-lasting client relationships, to help you make the best business decisions at an exceptional and timely standard.",
+    "vision": {
+      "title": "Our Vision",
+      "content": "Our vision is to become a leading professional consulting company in Egypt, KSA and the Middle East, delivering top-tier Financial & Business services in alignment with our values and highest quality standards to meet the needs of our customers, ensuring long-term success for both local and foreign businesses."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "Our mission is to help the organizations move their mission & strategy forward. we simplify your operations while improving the service experience for all stakeholders and enhance the sustainability of our strategic relationship and provide value-added services to our clients."
+    },
+    "goal": {
+      "title": "Our Goal",
+      "content": "Our goal is to uphold a steadfast bridge of trust with our customers by delivering value-added services while adhering to the highest professional standards. We ensure that our services align with the principles of integrity, objectivity, professionalism, necessary care, confidentiality and ethical conduct."
+    },
+    "values": {
+      "title": "Our Values",
+      "items": {
+        "integrity": "Integrity And Accuracy",
+        "quality": "Quality And Motivation",
+        "attention": "Attention and Transparency",
+        "commitment": "Commitment and Confidentiality"
+      }
+    },
+    "pricing": {
+      "title": "Our Pricing Strategy",
+      "content": "We are dedicated to providing high-quality services that not only meet but exceed the expectations of our clients. we ensure that our service charges remain competitive, offering exceptional value without compromising on the quality our clients deserve."
+    },
+    "ceo": {
+      "title": "CEO Word",
+      "content": "Capital Smart Consultants has established a reputable brand known for delivering tailored solutions to diverse business needs. Our services cater to both local and foreign businesses seeking to invest in the Egypt and Saudi market, offering a blend of business expertise, extensive experience, local insights, networking capabilities, and strategic guidance to ensure the success of our clients in their ventures. accelerate business development in emerging markets, minimizing investment risks by capitalizing promising opportunities aligning with Vision 2030 initiatives",
+      "name": "Sameh Said",
+      "position": "CEO"
+    }
+  },
+  "whyUs": {
+    "title": "Why Investors Partner with Us?",
+    "content": "We provide strategic advice for informed investment decisions. We prioritize business compliance with laws and standards to safeguard investments. Operating with passion, integrity, and meticulous attention to detail, we offer personalized, customer-centric services through dedicated finance experts who understand your business inside out."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Scope of services:",
+    "items": {
+      "bookkeeping": {
+        "title": "Bookkeeping",
+        "description": "Comprehensive bookkeeping services to maintain accurate financial records",
+        "items": [
+          "Recording daily transactions",
+          "Accounts payable management",
+          "Accounts receivable management",
+          "Banks, Letter of Credit and Letter of Guarantee",
+          "Preparation of Financial Statements",
+          "Monthly payroll and/or process your social insurance function on a retainer basis"
+        ]
+      },
+      "financialSupervision": {
+        "title": "Financial Supervision",
+        "description": "Expert financial oversight to ensure compliance and optimal performance",
+        "items": [
+          "Budget planning and tracking",
+          "Cash flow analysis",
+          "Financial compliance oversight",
+          "Internal control evaluations"
+        ]
+      },
+      "virtualCFO": {
+        "title": "Virtual CFO",
+        "description": "A CFO's / FM's solid expertise, guiding all financial activities, serves as an integral and reliable asset. Comprehensive financial reporting is essential for efficiently developing your financial, operational, and risk management strategies."
+      },
+      "dueDiligence": {
+        "title": "Due Diligence",
+        "description": "Tasks for due diligence typically involve a comprehensive examination and analysis of a business or investment opportunity. Due diligence is the legal, operational and financial assessment."
+      },
+      "zakatTax": {
+        "title": "Zakat And Tax Advisory Services",
+        "description": "Providing guidance and expertise to individuals and businesses on matters related to Zakat and Taxes."
+      },
+      "managementConsulting": {
+        "title": "Management Consulting Services",
+        "description": "The management consulting service clarifies the ideas put forward that the client can rely on regarding the internal and external systems."
+      },
+      "mergersAcquisitions": {
+        "title": "Mergers & Acquisitions",
+        "description": "Mergers and Acquisitions is our core service and we have built a reputation for providing unparalleled M&A support to companies and investors."
+      },
+      "financialAdvisory": {
+        "title": "Financial Advisory",
+        "description": "Capital Smart Consulting provides specialized, high quality financial advisory services."
+      },
+      "familyOffice": {
+        "title": "Family Office Advisory",
+        "description": "Capital Smart Consulting assists high-net-worth families in optimizing their existing portfolios by creating a detailed asset allocation to diversify investments and improve risk-adjusted returns."
+      },
+      "erpImplementation": {
+        "title": "ERP Implementation",
+        "description": "Comprehensive ERP implementation services to streamline your business operations."
+      },
+      "feasibilityStudy": {
+        "title": "Preparing Feasibility Study",
+        "description": "Preparing a Feasibility Study involves conducting a comprehensive analysis to determine the viability and potential success of a proposed project or business venture."
+      },
+      "loans": {
+        "title": "Facilitating Soft and Commercial Loans",
+        "description": "When it comes to facilitating Soft and Commercial Loans services, there are several key aspects involved in assisting individuals and businesses with accessing financial assistance."
+      },
+      "landAllocation": {
+        "title": "Facilitating Land Allocation for Industrial Projects",
+        "description": "Facilitating land allocation for industrial projects involves a range of services aimed at assisting businesses in acquiring suitable land for their industrial ventures."
+      },
+      "financialValuations": {
+        "title": "Financial Valuations",
+        "description": "In today's vigorous business environment, rigorous regulatory setting and dynamic economic cycles; asset valuation is crucial. We have deep knowledge in valuing shares, businesses, tangible and intangible assets in a wide range of industries and markets."
+      },
+      "financialModelling": {
+        "title": "Financial Modelling"
+      },
+      "internalControls": {
+        "title": "Internal Controls"
+      },
+      "budgeting": {
+        "title": "Budgeting & Planning"
+      },
+      "compliance": {
+        "title": "Control & Compliance"
+      },
+      "digitalTransformation": {
+        "title": "Digital Transformation & ERP Implementations"
+      }
+    }
+  },
+  "career": {
+    "title": "Career & Training",
+    "description": "Capital Smart Consulting Services prioritize team collaboration and intercultural competencies. Our high-performance, tightly integrated teams across MENA require individuals who excel in working seamlessly across borders, engaging effectively with colleagues from diverse cultural backgrounds.",
+    "email": "careers@CapitalSmartFBP.com",
+    "training": {
+      "title": "Training",
+      "description": "We collaborate with you to grasp your objectives and develop tailored tools and training sessions aimed at enhancing your skill set through training courses focused on professional certificates. Our goal is to assist you in building internal capacity and boosting your expertise."
+    },
+    "team": {
+      "title": "Our Team",
+      "description": "The excellence of our company is a direct reflection of the exceptional talent within our team. Our office boasts a select group of highly qualified professionals with diverse expertise in accounting, finance, and management. This blend of skills and experience results in a unique synergy that enables us to deliver unparalleled professional services to our valued clients.",
+      "ceo": {
+        "name": "Sameh Said Abdel Fatah, CMA",
+        "title": "Founder and CEO",
+        "qualifications": [
+          "16+ year of experience in Business, Corporate Finance, banking and financial advisory",
+          "Finance Manager at Al-Othman Holding Company",
+          "Finance Manager at ESPAC Building Materials Company",
+          "CMA Holder",
+          "More than 16 years of experience in Accounting & Finance domain, overseeing accounting & financial operations, performing audit planning, and providing support for strategic organizational decisions",
+          "CMA -USA from Institute of Management Accountant – 2019",
+          "Bachelor's in accounting & finance, Faculty of Commerce, Zagazig University – 2008",
+          "ORACLE"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "You are always welcomed to reach out are always available to answer any questions you may have.",
+    "address": "",
+    "email": "",
+    "phone": "+02 01029700534",
+    "mobile": "+20 1029700534",
+    "hours": "8:00am-5:00pm",
+    "days": "Fri & Sat Closed",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "mobile": "Mobile",
+      "message": "Message",
+      "submit": "Submit"
+    }
+  },
+  "consultation": {
+    "title": "Book Consultation",
+    "subtitle": "Get in Touch for Expert Advice and Business Solutions",
+    "free": {
+      "title": "Free Virtual Consultation",
+      "description": "Grab some time with us to discuss how we can serve your community!",
+      "duration": "Duration: 30 minutes",
+      "price": "Price: Free"
+    },
+    "bookNow": "Book Now"
+  },
+  "common": {
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "bookConsultation": "Book Consultation"
+  }
+}
